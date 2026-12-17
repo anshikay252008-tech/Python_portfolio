@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Developer Portfolio</title>
+<style>
+:root { --bg:#0b1020; --panel:#151d31; --text:#eef2ff; --muted:#aab5d0; --accent:#70e1b5; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{padding:56px 20px;text-align:center;background:linear-gradient(135deg,#14243b,#0b1020)}
+.tag{display:inline-block;padding:6px 12px;border:1px solid #35516a;border-radius:20px;color:var(--accent);font-size:14px}
+h1{font-size:clamp(32px,6vw,52px);margin:18px 0 8px}
+header p{max-width:620px;margin:0 auto;color:var(--muted)}
+main{max-width:950px;margin:0 auto;padding:28px 18px}
+section{margin:28px 0}
+h2{color:var(--accent);margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--panel);padding:20px;border:1px solid #26334c;border-radius:14px}
+.card h3{margin-top:0}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:#202d45;padding:8px 12px;border-radius:9px;color:#dce8ff}
+small,.muted{color:var(--muted)}
+a{color:var(--accent)}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid #26334c}
+.note{border-left:3px solid var(--accent);padding:12px 16px;background:#121a2b;color:var(--muted);border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">PYTHON DEVELOPER • PORTFOLIO</span>
+  <h1>Hello, I'm a Python Developer</h1>
+  <p>I build beginner-friendly Python solutions, useful scripts, and small automation projects. Explore my sample work below.</p>
+</header>
+<main>
+  <section>
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I enjoy programming with Python and solving problems through code. I am building practical projects and improving my skills in programming and automation.</p>
+      <p class="muted">This is a starter portfolio. Replace this introduction with your own experience and only list skills you can confidently demonstrate.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">Python</span><span class="skill">Problem Solving</span>
+      <span class="skill">Loops & Functions</span><span class="skill">Lists & Dictionaries</span>
+      <span class="skill">Basic Automation</span><span class="skill">Debugging</span>
+    </div>
+  </section>
+  <section>
+    <h2>Sample Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>🧮 Python Calculator</h3>
+        <p>A simple calculator that performs arithmetic operations and handles invalid input.</p>
+        <small>Tech: Python</small>
+      </article>
+      <article class="card">
+        <h3>🎓 Student Record Manager</h3>
+        <p>A small program to add, view, and manage student names and marks.</p>
+        <small>Tech: Python • Lists • Dictionaries</small>
+      </article>
+      <article class="card">
+        <h3>📁 File Organizer</h3>
+        <p>A script concept that sorts files into folders by file type. Test safely on sample files.</p>
+        <small>Tech: Python • pathlib</small>
+      </article>
+    </div>
+    <p class="note">These are portfolio project ideas, not claims that completed projects are already available. Add screenshots, code links, and descriptions after you build and test each project.</p>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Interested in working together? You can reach me through my freelancing profile.</p>
+      <p><strong>Fiverr:</strong> <span class="muted">Add your Fiverr profile link here</span></p>
+      <p><strong>GitHub:</strong> <span class="muted">Add your GitHub profile link here</span></p>
+    </div>
+  </section>
+</main>
+<footer>Portfolio starter • Customize with your real skills and completed work</footer>
+</body>
+</html>
